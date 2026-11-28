@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/zl875136491/codecho-releases/main/schemas/latest.schema.json",
+  "title": "Codecho Release Manifest",
+  "description": "Schema for latest-pocket.json, latest-desktop.json, and latest-worker.json in zl875136491/codecho-releases.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "target",
+    "channel",
+    "version",
+    "tag",
+    "published_at",
+    "release_url",
+    "changelog",
+    "notes",
+    "checksums_url",
+    "assets"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "target": {
+      "type": "string",
+      "enum": ["pocket", "desktop", "worker"]
+    },
+    "channel": {
+      "type": "string",
+      "enum": ["stable", "prerelease"]
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "build": {
+      "type": "string"
+    },
+    "tag": {
+      "type": "string",
+      "pattern": "^(pocket|desktop|worker)-v.+"
+    },
+    "source_commit": {
+      "type": "string"
+    },
+    "published_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "release_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "changelog": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "checksums_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "assets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "platform",
+          "os",
+          "arch",
+          "kind",
+          "size",
+          "sha256",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "platform": {
+            "type": "string",
+            "minLength": 1
+          },
+          "os": {
+            "type": "string",
+            "enum": ["ios", "darwin", "linux"]
+          },
+          "arch": {
+            "type": "string",
+            "enum": ["arm64", "amd64", "universal"]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["ipa", "app.zip", "tar.gz", "binary"]
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    }
+  }
+}

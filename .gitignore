@@ -1,0 +1,18 @@
+# Local build & staging artifacts
+dist/
+.tmp/
+*.log
+
+# Binary release packages (uploaded as GitHub Release assets, never committed to git)
+*.ipa
+*.zip
+*.tar.gz
+*.tgz
+*.dmg
+*.app/
+checksums.txt
+
+# OS / Editor
+.DS_Store
+*.swp
+*.bak
