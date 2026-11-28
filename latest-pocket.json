@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "target": "pocket",
+  "channel": "stable",
+  "version": "0.1.1",
+  "tag": "pocket-v0.1.1",
+  "published_at": "2026-11-28T14:45:26+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.1.1",
+  "changelog": "- Shift 项目详情页升级（project_browse_v1）：新增工作项与交接（Work Items & Handoffs）层级钻取、按需分页与状态/环境标签筛选；去除公共项目简要卡片，改为当前分栏标题与子分栏布局\n- 支持会话内事务化 `/shift` 驱动切换与失败回滚，修复驱动切换分割卡片宽度挤压问题\n- 支持 Worker 持久化自定义会话图标（12 款预设图标与自定义图片上传）\n- 会话顶部导航栏新增一级 RAW / PTY 终端输出快捷入口\n- 设置页新增只读版本检查与更新提示（适配 codecho-releases 发布清单）",
+  "notes": [
+    "Shift 项目详情页升级（project_browse_v1）：新增工作项与交接（Work Items & Handoffs）层级钻取、按需分页与状态/环境标签筛选；去除公共项目简要卡片，改为当前分栏标题与子分栏布局",
+    "支持会话内事务化 `/shift` 驱动切换与失败回滚，修复驱动切换分割卡片宽度挤压问题",
+    "支持 Worker 持久化自定义会话图标（12 款预设图标与自定义图片上传）",
+    "会话顶部导航栏新增一级 RAW / PTY 终端输出快捷入口",
+    "设置页新增只读版本检查与更新提示（适配 codecho-releases 发布清单）"
+  ],
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.1.1/checksums.txt",
+  "assets": [
+    {
+      "name": "Codecho-Pocket-v0.1.1-iOS-unsigned.ipa",
+      "platform": "ios",
+      "os": "ios",
+      "arch": "arm64",
+      "kind": "ipa",
+      "size": 8589731,
+      "sha256": "16e64d7b51236c058a1ccc98ddf41ebc8c501c7e6e86bf31ad5e13bdffa78050",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.1.1/Codecho-Pocket-v0.1.1-iOS-unsigned.ipa"
+    }
+  ],
+  "build": "2",
+  "source_commit": "3c8df88"
+}
