@@ -2,29 +2,29 @@
   "schema_version": 1,
   "target": "desktop",
   "channel": "stable",
-  "version": "0.2.0",
-  "tag": "desktop-v0.2.0",
-  "published_at": "2026-11-30T09:56:42+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/desktop-v0.2.0",
-  "changelog": "- 新增 `GROK_BUILD` 驱动支持与品牌图标资源\n- 修复 C-03.4 同设备多账号身份隔离（按 `(pipeURL, email)` 隔离设备身份、密钥、聊天记录与设置，未登录 DirectOnly 独立命名空间，403 归属冲突自动轮换重试）\n- Shift 项目检视器新增项目级 Skill 管理界面（浏览、创建、编辑、启停与删除）",
+  "version": "0.2.1",
+  "tag": "desktop-v0.2.1",
+  "published_at": "2026-11-30T16:14:52+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/desktop-v0.2.1",
+  "changelog": "- 修复自更新与覆盖安装后旧进程未退出导致双开互踢连接震荡（新增单实例接管机制与模态窗口退出兜底）\n- 修复单进程启动并发建连竞态，新增 `1008 / replaced` 冲突退避与 10 秒稳定期策略\n- 会话内 `/quota` 改为仅查当前会话驱动，支持无限额 / 金额与 Antigravity 模型列表展示",
   "notes": [
-    "新增 `GROK_BUILD` 驱动支持与品牌图标资源",
-    "修复 C-03.4 同设备多账号身份隔离（按 `(pipeURL, email)` 隔离设备身份、密钥、聊天记录与设置，未登录 DirectOnly 独立命名空间，403 归属冲突自动轮换重试）",
-    "Shift 项目检视器新增项目级 Skill 管理界面（浏览、创建、编辑、启停与删除）"
+    "修复自更新与覆盖安装后旧进程未退出导致双开互踢连接震荡（新增单实例接管机制与模态窗口退出兜底）",
+    "修复单进程启动并发建连竞态，新增 `1008 / replaced` 冲突退避与 10 秒稳定期策略",
+    "会话内 `/quota` 改为仅查当前会话驱动，支持无限额 / 金额与 Antigravity 模型列表展示"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.2.0/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.2.1/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Desktop-v0.2.0-macOS-universal.zip",
+      "name": "Codecho-Desktop-v0.2.1-macOS-universal.zip",
       "platform": "macos/universal",
       "os": "darwin",
       "arch": "universal",
       "kind": "app.zip",
-      "size": 13742717,
-      "sha256": "8fc49c3429690b37a74603b58db16f256f120d256ad6b63ea2839b22bb2c359d",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.2.0/Codecho-Desktop-v0.2.0-macOS-universal.zip"
+      "size": 13807969,
+      "sha256": "edaa94635aabb6117a33b11b6255de7f656f53e063f756b3fc7421fd21228f8b",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.2.1/Codecho-Desktop-v0.2.1-macOS-universal.zip"
     }
   ],
-  "build": "3",
-  "source_commit": "5b45911"
+  "build": "4",
+  "source_commit": "500f7ba"
 }
