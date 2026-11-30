@@ -2,31 +2,29 @@
   "schema_version": 1,
   "target": "pocket",
   "channel": "stable",
-  "version": "0.1.1",
-  "tag": "pocket-v0.1.1",
-  "published_at": "2026-11-28T14:45:26+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.1.1",
-  "changelog": "- Shift 项目详情页升级（project_browse_v1）：新增工作项与交接（Work Items & Handoffs）层级钻取、按需分页与状态/环境标签筛选；去除公共项目简要卡片，改为当前分栏标题与子分栏布局\n- 支持会话内事务化 `/shift` 驱动切换与失败回滚，修复驱动切换分割卡片宽度挤压问题\n- 支持 Worker 持久化自定义会话图标（12 款预设图标与自定义图片上传）\n- 会话顶部导航栏新增一级 RAW / PTY 终端输出快捷入口\n- 设置页新增只读版本检查与更新提示（适配 codecho-releases 发布清单）",
+  "version": "0.2.0",
+  "tag": "pocket-v0.2.0",
+  "published_at": "2026-11-30T09:58:57+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.2.0",
+  "changelog": "- 新增 `GROK_BUILD` 驱动支持与 iOS 品牌图标资源\n- 修复 C-03.4 同部 iPhone 多账号切换身份隔离（新增 `AccountIdentityScope`，按 `(pipeURL, email)` 隔离身份、Pin、Token、聊天记录与设置，403 归属冲突自动轮换重试）\n- Shift 项目详情页新增 Skill 管理功能，支持移动端浏览、增删改查与状态筛选",
   "notes": [
-    "Shift 项目详情页升级（project_browse_v1）：新增工作项与交接（Work Items & Handoffs）层级钻取、按需分页与状态/环境标签筛选；去除公共项目简要卡片，改为当前分栏标题与子分栏布局",
-    "支持会话内事务化 `/shift` 驱动切换与失败回滚，修复驱动切换分割卡片宽度挤压问题",
-    "支持 Worker 持久化自定义会话图标（12 款预设图标与自定义图片上传）",
-    "会话顶部导航栏新增一级 RAW / PTY 终端输出快捷入口",
-    "设置页新增只读版本检查与更新提示（适配 codecho-releases 发布清单）"
+    "新增 `GROK_BUILD` 驱动支持与 iOS 品牌图标资源",
+    "修复 C-03.4 同部 iPhone 多账号切换身份隔离（新增 `AccountIdentityScope`，按 `(pipeURL, email)` 隔离身份、Pin、Token、聊天记录与设置，403 归属冲突自动轮换重试）",
+    "Shift 项目详情页新增 Skill 管理功能，支持移动端浏览、增删改查与状态筛选"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.1.1/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.2.0/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Pocket-v0.1.1-iOS-unsigned.ipa",
+      "name": "Codecho-Pocket-v0.2.0-iOS-unsigned.ipa",
       "platform": "ios",
       "os": "ios",
       "arch": "arm64",
       "kind": "ipa",
-      "size": 8589731,
-      "sha256": "16e64d7b51236c058a1ccc98ddf41ebc8c501c7e6e86bf31ad5e13bdffa78050",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.1.1/Codecho-Pocket-v0.1.1-iOS-unsigned.ipa"
+      "size": 8765745,
+      "sha256": "08f393b6b027cb3f656ae98696c3c856b201853172d8c17fec3022d88c677904",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.2.0/Codecho-Pocket-v0.2.0-iOS-unsigned.ipa"
     }
   ],
-  "build": "2",
-  "source_commit": "3c8df88"
+  "build": "3",
+  "source_commit": "2122af8"
 }
