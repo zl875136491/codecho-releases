@@ -2,29 +2,31 @@
   "schema_version": 1,
   "target": "pocket",
   "channel": "stable",
-  "version": "0.2.1",
-  "tag": "pocket-v0.2.1",
-  "published_at": "2026-11-30T16:17:01+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.2.1",
-  "changelog": "- 修复浅色模式下 RAW / PTY 终端输出页导航栏、搜索框与 ANSI 配色对比度显示问题\n- 会话内 `/quota` 及卡片刷新改为仅查询并展示当前会话驱动，支持无限额 / 金额与 Antigravity 模型标签展示\n- 同步重连串行化、`1008 / replaced` 冲突退避及离线本地直连公钥容错策略",
+  "version": "0.3.0",
+  "tag": "pocket-v0.3.0",
+  "published_at": "2026-12-09T10:56:14+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.3.0",
+  "changelog": "- 修复项目详情页（ProjectDetailView）因 SwiftUI 视图泛型嵌套过深导致进入即闪退的问题\n- 新增项目级任务规划与定时调度队列（Todo），支持依赖接力、排序编排与会话直跳\n- 新增工作站 Localhost 未发布端口端到端加密反向代理与 App 内实时预览\n- 会话列表升级为「全部｜会话｜讨论组」三分栏，统一左滑置顶/右滑删除与二次确认，强化讨论组增量同步与本地持久化\n- 支持附件下载至 App 本地存储目录、图片会话内预览及系统分享面板调用，精简下载按钮展示",
   "notes": [
-    "修复浅色模式下 RAW / PTY 终端输出页导航栏、搜索框与 ANSI 配色对比度显示问题",
-    "会话内 `/quota` 及卡片刷新改为仅查询并展示当前会话驱动，支持无限额 / 金额与 Antigravity 模型标签展示",
-    "同步重连串行化、`1008 / replaced` 冲突退避及离线本地直连公钥容错策略"
+    "修复项目详情页（ProjectDetailView）因 SwiftUI 视图泛型嵌套过深导致进入即闪退的问题",
+    "新增项目级任务规划与定时调度队列（Todo），支持依赖接力、排序编排与会话直跳",
+    "新增工作站 Localhost 未发布端口端到端加密反向代理与 App 内实时预览",
+    "会话列表升级为「全部｜会话｜讨论组」三分栏，统一左滑置顶/右滑删除与二次确认，强化讨论组增量同步与本地持久化",
+    "支持附件下载至 App 本地存储目录、图片会话内预览及系统分享面板调用，精简下载按钮展示"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.2.1/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.3.0/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Pocket-v0.2.1-iOS-unsigned.ipa",
+      "name": "Codecho-Pocket-v0.3.0-iOS-unsigned.ipa",
       "platform": "ios",
       "os": "ios",
       "arch": "arm64",
       "kind": "ipa",
-      "size": 8794441,
-      "sha256": "cba9f728e4e14c683bd3d2b067225204c11303b51a02e6ca82a138fecc7c17d1",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.2.1/Codecho-Pocket-v0.2.1-iOS-unsigned.ipa"
+      "size": 10536662,
+      "sha256": "7a911a49f0a4f561e33bfbd98341e8b9c40a26330d421744b8b0b3916ba2f56d",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.3.0/Codecho-Pocket-v0.3.0-iOS-unsigned.ipa"
     }
   ],
-  "build": "4",
-  "source_commit": "ce2c39d"
+  "build": "5",
+  "source_commit": "f332ebf"
 }
