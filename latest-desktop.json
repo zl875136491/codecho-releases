@@ -2,29 +2,32 @@
   "schema_version": 1,
   "target": "desktop",
   "channel": "stable",
-  "version": "0.2.1",
-  "tag": "desktop-v0.2.1",
-  "published_at": "2026-11-30T16:14:52+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/desktop-v0.2.1",
-  "changelog": "- 修复自更新与覆盖安装后旧进程未退出导致双开互踢连接震荡（新增单实例接管机制与模态窗口退出兜底）\n- 修复单进程启动并发建连竞态，新增 `1008 / replaced` 冲突退避与 10 秒稳定期策略\n- 会话内 `/quota` 改为仅查当前会话驱动，支持无限额 / 金额与 Antigravity 模型列表展示",
+  "version": "0.4.0",
+  "tag": "desktop-v0.4.0",
+  "published_at": "2026-12-15T20:50:33+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/desktop-v0.4.0",
+  "changelog": "- 新增跨机器 Shift 同步 UI、对端背书触发、7a 合并确认弹窗与条目 `machine_scope` 控制，以及项目 Todo 规划队列与 `force_pipe_relay` / 已读回执支持\n- 修复计划产生的会话在点击阅读后无法清除消息角标的问题\n- 设置中心升级：「外观与皮肤」更名为「界面与外观」并新增字体、字号、行距、密度与阅读宽度等配置；「数据与缓存」新增多维度本地缓存扫描、访达打开与精细化清除\n- 侧边栏与标题栏重排：讨论组归属项目内展示、项目支持置顶与折叠并固定「已折叠」区于底部、工作站卡片移至左下角、全高图标、工具栏分隔通知/设置，标题栏改为「项目 | title | 状态 | agent」横向无图标排布\n- Shift 项目检查器与详情卡片优化：列表改为紧凑摘要且重复操作按钮仅 hover 显示；不同数据类型使用专属卡片并改用左上角红点关闭；修复卡片连续左右方向键切换，分栏标签支持鼠标滚轮横向滚动与 `<`/`>` 切换\n- 性能优化：引入 ANSI/时间线/文件索引缓存、防抖持久化与乐观更新回滚，消除 SwiftUI 高频重绘",
   "notes": [
-    "修复自更新与覆盖安装后旧进程未退出导致双开互踢连接震荡（新增单实例接管机制与模态窗口退出兜底）",
-    "修复单进程启动并发建连竞态，新增 `1008 / replaced` 冲突退避与 10 秒稳定期策略",
-    "会话内 `/quota` 改为仅查当前会话驱动，支持无限额 / 金额与 Antigravity 模型列表展示"
+    "新增跨机器 Shift 同步 UI、对端背书触发、7a 合并确认弹窗与条目 `machine_scope` 控制，以及项目 Todo 规划队列与 `force_pipe_relay` / 已读回执支持",
+    "修复计划产生的会话在点击阅读后无法清除消息角标的问题",
+    "设置中心升级：「外观与皮肤」更名为「界面与外观」并新增字体、字号、行距、密度与阅读宽度等配置；「数据与缓存」新增多维度本地缓存扫描、访达打开与精细化清除",
+    "侧边栏与标题栏重排：讨论组归属项目内展示、项目支持置顶与折叠并固定「已折叠」区于底部、工作站卡片移至左下角、全高图标、工具栏分隔通知/设置，标题栏改为「项目 | title | 状态 | agent」横向无图标排布",
+    "Shift 项目检查器与详情卡片优化：列表改为紧凑摘要且重复操作按钮仅 hover 显示；不同数据类型使用专属卡片并改用左上角红点关闭；修复卡片连续左右方向键切换，分栏标签支持鼠标滚轮横向滚动与 `<`/`>` 切换",
+    "性能优化：引入 ANSI/时间线/文件索引缓存、防抖持久化与乐观更新回滚，消除 SwiftUI 高频重绘"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.2.1/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.4.0/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Desktop-v0.2.1-macOS-universal.zip",
+      "name": "Codecho-Desktop-v0.4.0-macOS-universal.zip",
       "platform": "macos/universal",
       "os": "darwin",
       "arch": "universal",
       "kind": "app.zip",
-      "size": 13807969,
-      "sha256": "edaa94635aabb6117a33b11b6255de7f656f53e063f756b3fc7421fd21228f8b",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.2.1/Codecho-Desktop-v0.2.1-macOS-universal.zip"
+      "size": 17560413,
+      "sha256": "d02d0ae520837befed9ca057b6c51bea7127405e9b34a666138df5861fa50ebe",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.4.0/Codecho-Desktop-v0.4.0-macOS-universal.zip"
     }
   ],
-  "build": "4",
-  "source_commit": "500f7ba"
+  "build": "5",
+  "source_commit": "e0d04c7"
 }
