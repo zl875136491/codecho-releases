@@ -2,31 +2,30 @@
   "schema_version": 1,
   "target": "pocket",
   "channel": "stable",
-  "version": "0.3.0",
-  "tag": "pocket-v0.3.0",
-  "published_at": "2026-12-09T10:56:14+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.3.0",
-  "changelog": "- 修复项目详情页（ProjectDetailView）因 SwiftUI 视图泛型嵌套过深导致进入即闪退的问题\n- 新增项目级任务规划与定时调度队列（Todo），支持依赖接力、排序编排与会话直跳\n- 新增工作站 Localhost 未发布端口端到端加密反向代理与 App 内实时预览\n- 会话列表升级为「全部｜会话｜讨论组」三分栏，统一左滑置顶/右滑删除与二次确认，强化讨论组增量同步与本地持久化\n- 支持附件下载至 App 本地存储目录、图片会话内预览及系统分享面板调用，精简下载按钮展示",
+  "version": "0.4.0",
+  "tag": "pocket-v0.4.0",
+  "published_at": "2026-12-15T20:52:19+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.4.0",
+  "changelog": "- 新增跨机器 Shift 同步 UI 与协议支持：集成 `cps1-p2p` 密钥派生、对端背书签名触发、7a 合并确认弹窗与条目 `machine_scope` 切换\n- 升级项目 Todo 同步与调度校验：支持增量 delta 同步、乐观更新回滚快照、`projectTodosV1` 能力门控与历史时间校验（`ShiftTodoScheduleHelper`）\n- 性能优化：加密与磁盘 IO 异步化、持久化防抖并消除 SwiftUI 高频无效重绘\n- 新增跨语言向量与 Todo 增量回滚、调度校验单元测试",
   "notes": [
-    "修复项目详情页（ProjectDetailView）因 SwiftUI 视图泛型嵌套过深导致进入即闪退的问题",
-    "新增项目级任务规划与定时调度队列（Todo），支持依赖接力、排序编排与会话直跳",
-    "新增工作站 Localhost 未发布端口端到端加密反向代理与 App 内实时预览",
-    "会话列表升级为「全部｜会话｜讨论组」三分栏，统一左滑置顶/右滑删除与二次确认，强化讨论组增量同步与本地持久化",
-    "支持附件下载至 App 本地存储目录、图片会话内预览及系统分享面板调用，精简下载按钮展示"
+    "新增跨机器 Shift 同步 UI 与协议支持：集成 `cps1-p2p` 密钥派生、对端背书签名触发、7a 合并确认弹窗与条目 `machine_scope` 切换",
+    "升级项目 Todo 同步与调度校验：支持增量 delta 同步、乐观更新回滚快照、`projectTodosV1` 能力门控与历史时间校验（`ShiftTodoScheduleHelper`）",
+    "性能优化：加密与磁盘 IO 异步化、持久化防抖并消除 SwiftUI 高频无效重绘",
+    "新增跨语言向量与 Todo 增量回滚、调度校验单元测试"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.3.0/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.0/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Pocket-v0.3.0-iOS-unsigned.ipa",
+      "name": "Codecho-Pocket-v0.4.0-iOS-unsigned.ipa",
       "platform": "ios",
       "os": "ios",
       "arch": "arm64",
       "kind": "ipa",
-      "size": 10536662,
-      "sha256": "7a911a49f0a4f561e33bfbd98341e8b9c40a26330d421744b8b0b3916ba2f56d",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.3.0/Codecho-Pocket-v0.3.0-iOS-unsigned.ipa"
+      "size": 10955466,
+      "sha256": "723ac100c3f587b9280460d723955cc083b8d78642bfb5bc4bf191cc60b8c161",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.0/Codecho-Pocket-v0.4.0-iOS-unsigned.ipa"
     }
   ],
-  "build": "5",
-  "source_commit": "f332ebf"
+  "build": "6",
+  "source_commit": "39e192d"
 }
