@@ -2,59 +2,59 @@
   "schema_version": 1,
   "target": "worker",
   "channel": "stable",
-  "version": "0.2.1",
-  "tag": "worker-v0.2.1",
-  "published_at": "2026-11-30T16:12:14+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/worker-v0.2.1",
-  "changelog": "- 会话内 `/quota` 及卡片刷新改为仅查询并展示当前会话驱动\n- Antigravity `/usage` 改为结构化动态解析（支持分组、模型标签与多周期窗口自动扩展）\n- Claude Code 支持官方 OAuth 失败后回退 Sub2API / New-API / OpenAI 兼容中转额度查询\n- Grok Build 改为通过 xAI CLI `/v1/billing?format=credits` API 实时查询额度（兼容嵌套 `auth.json`）",
+  "version": "0.4.0",
+  "tag": "worker-v0.4.0",
+  "published_at": "2026-12-15T20:48:25+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/worker-v0.4.0",
+  "changelog": "- 新增跨机器 Shift 同步能力：基于 `cps1-p2p` 对称端到端加密与 Worker 对端背书，通过 `SHIFT_SYNC_TRIGGER` 支持单项目增量同步、7a 同名项目合并确认与磁盘锚点自愈\n- 数据库升级至 v17：Shift 数据全量采用 UUIDv7 与 `machine_scope` 属性，强化本地/跨机器隔离与 Agent 写入边界\n- 新增项目 Todo 调度器与自主执行会话、端到端加密 Localhost 端口反向代理及工作区并发 Git 状态查询\n- 修复讨论组与已读回执隔离、outbox 重试风暴、代理不可达直连回退与 MCP/Direct 帧解包问题",
   "notes": [
-    "会话内 `/quota` 及卡片刷新改为仅查询并展示当前会话驱动",
-    "Antigravity `/usage` 改为结构化动态解析（支持分组、模型标签与多周期窗口自动扩展）",
-    "Claude Code 支持官方 OAuth 失败后回退 Sub2API / New-API / OpenAI 兼容中转额度查询",
-    "Grok Build 改为通过 xAI CLI `/v1/billing?format=credits` API 实时查询额度（兼容嵌套 `auth.json`）"
+    "新增跨机器 Shift 同步能力：基于 `cps1-p2p` 对称端到端加密与 Worker 对端背书，通过 `SHIFT_SYNC_TRIGGER` 支持单项目增量同步、7a 同名项目合并确认与磁盘锚点自愈",
+    "数据库升级至 v17：Shift 数据全量采用 UUIDv7 与 `machine_scope` 属性，强化本地/跨机器隔离与 Agent 写入边界",
+    "新增项目 Todo 调度器与自主执行会话、端到端加密 Localhost 端口反向代理及工作区并发 Git 状态查询",
+    "修复讨论组与已读回执隔离、outbox 重试风暴、代理不可达直连回退与 MCP/Direct 帧解包问题"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.2.1/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/checksums.txt",
   "assets": [
     {
-      "name": "codecho_v0.2.1_darwin_arm64.tar.gz",
+      "name": "codecho_v0.4.0_darwin_arm64.tar.gz",
       "platform": "darwin/arm64",
       "os": "darwin",
       "arch": "arm64",
       "kind": "tar.gz",
-      "size": 8157192,
-      "sha256": "21684a5090a93c3451de6ea070c98f54b381c191d7e536ed8f856da180fc0e4b",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.2.1/codecho_v0.2.1_darwin_arm64.tar.gz"
+      "size": 8657008,
+      "sha256": "dae798864dd44cd168ffa8eac2dcb164ec650f3bba83d3e569e32dcdbb399766",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_darwin_arm64.tar.gz"
     },
     {
-      "name": "codecho_v0.2.1_darwin_amd64.tar.gz",
+      "name": "codecho_v0.4.0_darwin_amd64.tar.gz",
       "platform": "darwin/amd64",
       "os": "darwin",
       "arch": "amd64",
       "kind": "tar.gz",
-      "size": 8885812,
-      "sha256": "2556dc8b40fcfd0ec24d8964170e0263710cdce77011d0448c3f0ac039fd82ff",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.2.1/codecho_v0.2.1_darwin_amd64.tar.gz"
+      "size": 9427038,
+      "sha256": "9aff1e4bb1176ab01ab544e9c8f35a7a499ff6cd3c0079d414bcb8facfaee282",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_darwin_amd64.tar.gz"
     },
     {
-      "name": "codecho_v0.2.1_linux_arm64.tar.gz",
+      "name": "codecho_v0.4.0_linux_arm64.tar.gz",
       "platform": "linux/arm64",
       "os": "linux",
       "arch": "arm64",
       "kind": "tar.gz",
-      "size": 6960704,
-      "sha256": "06a87a0dbcc1d861d27999503bcdf4548a32772fc2eec92994e80631f090e8a5",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.2.1/codecho_v0.2.1_linux_arm64.tar.gz"
+      "size": 7386278,
+      "sha256": "0bad3f1dd338f4b7a818bdafa5639ff7404ce11f8fa966c3414e5e621a2b5c8c",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_linux_arm64.tar.gz"
     },
     {
-      "name": "codecho_v0.2.1_linux_amd64.tar.gz",
+      "name": "codecho_v0.4.0_linux_amd64.tar.gz",
       "platform": "linux/amd64",
       "os": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
-      "size": 7728763,
-      "sha256": "af83ad067c3f5972070cb20aaac1c6d2f6c1c75aa1e522ed3ab6f96edf4091ae",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.2.1/codecho_v0.2.1_linux_amd64.tar.gz"
+      "size": 8205098,
+      "sha256": "0eb9c081b5e673dc59bf368a364a2b377a76df80285eac432a3a137e3a9638eb",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_linux_amd64.tar.gz"
     }
   ],
-  "source_commit": "ea2eb94"
+  "source_commit": "5570a44"
 }
