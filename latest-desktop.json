@@ -2,32 +2,36 @@
   "schema_version": 1,
   "target": "desktop",
   "channel": "stable",
-  "version": "0.4.0",
-  "tag": "desktop-v0.4.0",
-  "published_at": "2026-12-15T20:50:33+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/desktop-v0.4.0",
-  "changelog": "- 新增跨机器 Shift 同步 UI、对端背书触发、7a 合并确认弹窗与条目 `machine_scope` 控制，以及项目 Todo 规划队列与 `force_pipe_relay` / 已读回执支持\n- 修复计划产生的会话在点击阅读后无法清除消息角标的问题\n- 设置中心升级：「外观与皮肤」更名为「界面与外观」并新增字体、字号、行距、密度与阅读宽度等配置；「数据与缓存」新增多维度本地缓存扫描、访达打开与精细化清除\n- 侧边栏与标题栏重排：讨论组归属项目内展示、项目支持置顶与折叠并固定「已折叠」区于底部、工作站卡片移至左下角、全高图标、工具栏分隔通知/设置，标题栏改为「项目 | title | 状态 | agent」横向无图标排布\n- Shift 项目检查器与详情卡片优化：列表改为紧凑摘要且重复操作按钮仅 hover 显示；不同数据类型使用专属卡片并改用左上角红点关闭；修复卡片连续左右方向键切换，分栏标签支持鼠标滚轮横向滚动与 `<`/`>` 切换\n- 性能优化：引入 ANSI/时间线/文件索引缓存、防抖持久化与乐观更新回滚，消除 SwiftUI 高频重绘",
+  "version": "0.4.1",
+  "tag": "desktop-v0.4.1",
+  "published_at": "2026-12-17T01:18:00+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/desktop-v0.4.1",
+  "changelog": "## Codecho Desktop v0.4.1 (Build 6)\n\n> [!IMPORTANT]\n> **架构发布说明**：自 `v0.4.1`（Build `6`）起，Codecho Desktop **之后将仅发布 Apple ARM（`arm64`）原生架构构建**，不再发布包含 `x86_64` 的 Universal 或 Intel 构建版本，以减少二进制体积并保持最优的 Apple Silicon 原生运行表现。\n\n### 主要更新与修复\n\n- **Apple ARM (`arm64`) 纯净原生构建**：移除 `x86_64` 切片与构建配置，仅打包原生 `arm64` 应用包（`Codecho-Desktop-v0.4.1-macOS-arm64.zip`）。\n- **仓库详情卡片增强与分页 Git 历史**：移除外部独立「项目模块与校验命令」卡片并将对应模块/校验命令整合进所属仓库卡片内部；新增分支摘要信息以及当前分支 Git 提交记录的分页加载与浏览。\n- **归因日志详情可视化**：接入精确的回合差异归因记录，支持解析并在卡片内清晰展示变更文件、提示词与步骤摘要等完整详情。\n- **修复搜索框中文输入法（IME）误触发**：命令面板搜索输入框在输入法候选上屏确认阶段按下回车时，不再误执行搜索列表首项命令。\n- **消除刷新按钮导致的页面抖动**：统一「数据与缓存」设置页及其他可刷新面板的刷新控件固定尺寸占位，点击刷新过程不再引发界面跳动。\n- **侧边栏视觉精简**：移除左上角冗余 `Codecho` 文字标识。",
   "notes": [
-    "新增跨机器 Shift 同步 UI、对端背书触发、7a 合并确认弹窗与条目 `machine_scope` 控制，以及项目 Todo 规划队列与 `force_pipe_relay` / 已读回执支持",
-    "修复计划产生的会话在点击阅读后无法清除消息角标的问题",
-    "设置中心升级：「外观与皮肤」更名为「界面与外观」并新增字体、字号、行距、密度与阅读宽度等配置；「数据与缓存」新增多维度本地缓存扫描、访达打开与精细化清除",
-    "侧边栏与标题栏重排：讨论组归属项目内展示、项目支持置顶与折叠并固定「已折叠」区于底部、工作站卡片移至左下角、全高图标、工具栏分隔通知/设置，标题栏改为「项目 | title | 状态 | agent」横向无图标排布",
-    "Shift 项目检查器与详情卡片优化：列表改为紧凑摘要且重复操作按钮仅 hover 显示；不同数据类型使用专属卡片并改用左上角红点关闭；修复卡片连续左右方向键切换，分栏标签支持鼠标滚轮横向滚动与 `<`/`>` 切换",
-    "性能优化：引入 ANSI/时间线/文件索引缓存、防抖持久化与乐观更新回滚，消除 SwiftUI 高频重绘"
+    "## Codecho Desktop v0.4.1 (Build 6)",
+    "> [!IMPORTANT]",
+    "> **架构发布说明**：自 `v0.4.1`（Build `6`）起，Codecho Desktop **之后将仅发布 Apple ARM（`arm64`）原生架构构建**，不再发布包含 `x86_64` 的 Universal 或 Intel 构建版本，以减少二进制体积并保持最优的 Apple Silicon 原生运行表现。",
+    "### 主要更新与修复",
+    "**Apple ARM (`arm64`) 纯净原生构建**：移除 `x86_64` 切片与构建配置，仅打包原生 `arm64` 应用包（`Codecho-Desktop-v0.4.1-macOS-arm64.zip`）。",
+    "**仓库详情卡片增强与分页 Git 历史**：移除外部独立「项目模块与校验命令」卡片并将对应模块/校验命令整合进所属仓库卡片内部；新增分支摘要信息以及当前分支 Git 提交记录的分页加载与浏览。",
+    "**归因日志详情可视化**：接入精确的回合差异归因记录，支持解析并在卡片内清晰展示变更文件、提示词与步骤摘要等完整详情。",
+    "**修复搜索框中文输入法（IME）误触发**：命令面板搜索输入框在输入法候选上屏确认阶段按下回车时，不再误执行搜索列表首项命令。",
+    "**消除刷新按钮导致的页面抖动**：统一「数据与缓存」设置页及其他可刷新面板的刷新控件固定尺寸占位，点击刷新过程不再引发界面跳动。",
+    "**侧边栏视觉精简**：移除左上角冗余 `Codecho` 文字标识。"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.4.0/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.4.1/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Desktop-v0.4.0-macOS-universal.zip",
-      "platform": "macos/universal",
+      "name": "Codecho-Desktop-v0.4.1-macOS-arm64.zip",
+      "platform": "macos/arm64",
       "os": "darwin",
-      "arch": "universal",
+      "arch": "arm64",
       "kind": "app.zip",
-      "size": 17560413,
-      "sha256": "d02d0ae520837befed9ca057b6c51bea7127405e9b34a666138df5861fa50ebe",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.4.0/Codecho-Desktop-v0.4.0-macOS-universal.zip"
+      "size": 10142339,
+      "sha256": "084f73b35c15b889d1abee1fedee466d7cb562ef90edd653178ee0b7f22766c9",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/desktop-v0.4.1/Codecho-Desktop-v0.4.1-macOS-arm64.zip"
     }
   ],
-  "build": "5",
-  "source_commit": "e0d04c7"
+  "build": "6",
+  "source_commit": "25aa8e8"
 }
