@@ -2,59 +2,57 @@
   "schema_version": 1,
   "target": "worker",
   "channel": "stable",
-  "version": "0.4.0",
-  "tag": "worker-v0.4.0",
-  "published_at": "2026-12-15T20:48:25+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/worker-v0.4.0",
-  "changelog": "- 新增跨机器 Shift 同步能力：基于 `cps1-p2p` 对称端到端加密与 Worker 对端背书，通过 `SHIFT_SYNC_TRIGGER` 支持单项目增量同步、7a 同名项目合并确认与磁盘锚点自愈\n- 数据库升级至 v17：Shift 数据全量采用 UUIDv7 与 `machine_scope` 属性，强化本地/跨机器隔离与 Agent 写入边界\n- 新增项目 Todo 调度器与自主执行会话、端到端加密 Localhost 端口反向代理及工作区并发 Git 状态查询\n- 修复讨论组与已读回执隔离、outbox 重试风暴、代理不可达直连回退与 MCP/Direct 帧解包问题",
+  "version": "0.4.1",
+  "tag": "worker-v0.4.1",
+  "published_at": "2026-12-17T01:15:49+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/worker-v0.4.1",
+  "changelog": "## Codecho Worker v0.4.1\n\n> [!IMPORTANT]\n> **架构发布说明**：自 `v0.4.1` 起，Apple / macOS 平台构建**仅发布 Apple ARM（`darwin/arm64`）原生版本**，后续版本将不再提供 Intel macOS（`darwin/amd64`）或 Universal 构建。（Linux 平台继续提供 `linux/arm64` 与 `linux/amd64`。）\n\n### 主要更新与修复\n\n- **仓库详情与分页 Git Log 接口**：支持分页获取当前分支的提交历史（`repo_commits`）与仓库状态摘要（当前分支、HEAD 提交、领先/落后计数及变更统计）。\n- **归因日志引擎修复**：按对话轮次前后对比工作区快照与 Git 提交差异，准确记录改动文件、用户输入提示、步骤摘要及响应内容，取代原先泛化且不准确的占位记录。\n- **单条活动/归因详情读取**：支持按日志 ID 查询完整归因详情（`activity`），供桌面端与移动端展示结构化变更信息。\n- **传输契约同步**：与 `codecho-pipe`、`codecho-shift`、`codecho-pocket` 同步最新 CPS payload 与查询结构。\n\n### 产物列表\n\n- `codecho_v0.4.1_darwin_arm64.tar.gz`（Apple Silicon / Apple ARM 原生）\n- `codecho_v0.4.1_linux_arm64.tar.gz`\n- `codecho_v0.4.1_linux_amd64.tar.gz`",
   "notes": [
-    "新增跨机器 Shift 同步能力：基于 `cps1-p2p` 对称端到端加密与 Worker 对端背书，通过 `SHIFT_SYNC_TRIGGER` 支持单项目增量同步、7a 同名项目合并确认与磁盘锚点自愈",
-    "数据库升级至 v17：Shift 数据全量采用 UUIDv7 与 `machine_scope` 属性，强化本地/跨机器隔离与 Agent 写入边界",
-    "新增项目 Todo 调度器与自主执行会话、端到端加密 Localhost 端口反向代理及工作区并发 Git 状态查询",
-    "修复讨论组与已读回执隔离、outbox 重试风暴、代理不可达直连回退与 MCP/Direct 帧解包问题"
+    "## Codecho Worker v0.4.1",
+    "> [!IMPORTANT]",
+    "> **架构发布说明**：自 `v0.4.1` 起，Apple / macOS 平台构建**仅发布 Apple ARM（`darwin/arm64`）原生版本**，后续版本将不再提供 Intel macOS（`darwin/amd64`）或 Universal 构建。（Linux 平台继续提供 `linux/arm64` 与 `linux/amd64`。）",
+    "### 主要更新与修复",
+    "**仓库详情与分页 Git Log 接口**：支持分页获取当前分支的提交历史（`repo_commits`）与仓库状态摘要（当前分支、HEAD 提交、领先/落后计数及变更统计）。",
+    "**归因日志引擎修复**：按对话轮次前后对比工作区快照与 Git 提交差异，准确记录改动文件、用户输入提示、步骤摘要及响应内容，取代原先泛化且不准确的占位记录。",
+    "**单条活动/归因详情读取**：支持按日志 ID 查询完整归因详情（`activity`），供桌面端与移动端展示结构化变更信息。",
+    "**传输契约同步**：与 `codecho-pipe`、`codecho-shift`、`codecho-pocket` 同步最新 CPS payload 与查询结构。",
+    "### 产物列表",
+    "`codecho_v0.4.1_darwin_arm64.tar.gz`（Apple Silicon / Apple ARM 原生）",
+    "`codecho_v0.4.1_linux_arm64.tar.gz`",
+    "`codecho_v0.4.1_linux_amd64.tar.gz`"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.1/checksums.txt",
   "assets": [
     {
-      "name": "codecho_v0.4.0_darwin_arm64.tar.gz",
+      "name": "codecho_v0.4.1_darwin_arm64.tar.gz",
       "platform": "darwin/arm64",
       "os": "darwin",
       "arch": "arm64",
       "kind": "tar.gz",
-      "size": 8657008,
-      "sha256": "dae798864dd44cd168ffa8eac2dcb164ec650f3bba83d3e569e32dcdbb399766",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_darwin_arm64.tar.gz"
+      "size": 8697817,
+      "sha256": "a6ee268d7c070424cfe4bc8c27cc5493042b03f7d5a2bb89fdd5458cf3b02f7e",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.1/codecho_v0.4.1_darwin_arm64.tar.gz"
     },
     {
-      "name": "codecho_v0.4.0_darwin_amd64.tar.gz",
-      "platform": "darwin/amd64",
-      "os": "darwin",
-      "arch": "amd64",
-      "kind": "tar.gz",
-      "size": 9427038,
-      "sha256": "9aff1e4bb1176ab01ab544e9c8f35a7a499ff6cd3c0079d414bcb8facfaee282",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_darwin_amd64.tar.gz"
-    },
-    {
-      "name": "codecho_v0.4.0_linux_arm64.tar.gz",
+      "name": "codecho_v0.4.1_linux_arm64.tar.gz",
       "platform": "linux/arm64",
       "os": "linux",
       "arch": "arm64",
       "kind": "tar.gz",
-      "size": 7386278,
-      "sha256": "0bad3f1dd338f4b7a818bdafa5639ff7404ce11f8fa966c3414e5e621a2b5c8c",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_linux_arm64.tar.gz"
+      "size": 7422017,
+      "sha256": "5c941dbf9c724c27491aaf720ad575fe2d3be21c4c7fcfc108aaac7d5354e001",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.1/codecho_v0.4.1_linux_arm64.tar.gz"
     },
     {
-      "name": "codecho_v0.4.0_linux_amd64.tar.gz",
+      "name": "codecho_v0.4.1_linux_amd64.tar.gz",
       "platform": "linux/amd64",
       "os": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
-      "size": 8205098,
-      "sha256": "0eb9c081b5e673dc59bf368a364a2b377a76df80285eac432a3a137e3a9638eb",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.0/codecho_v0.4.0_linux_amd64.tar.gz"
+      "size": 8246355,
+      "sha256": "6af4cfeb7442ab5cb64536647d422d1e7a0d557cd74f5b60167c0afc54e9a82c",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/worker-v0.4.1/codecho_v0.4.1_linux_amd64.tar.gz"
     }
   ],
-  "source_commit": "5570a44"
+  "source_commit": "9e1d7de"
 }
