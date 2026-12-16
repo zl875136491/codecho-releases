@@ -2,30 +2,35 @@
   "schema_version": 1,
   "target": "pocket",
   "channel": "stable",
-  "version": "0.4.0",
-  "tag": "pocket-v0.4.0",
-  "published_at": "2026-12-15T20:52:19+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.4.0",
-  "changelog": "- 新增跨机器 Shift 同步 UI 与协议支持：集成 `cps1-p2p` 密钥派生、对端背书签名触发、7a 合并确认弹窗与条目 `machine_scope` 切换\n- 升级项目 Todo 同步与调度校验：支持增量 delta 同步、乐观更新回滚快照、`projectTodosV1` 能力门控与历史时间校验（`ShiftTodoScheduleHelper`）\n- 性能优化：加密与磁盘 IO 异步化、持久化防抖并消除 SwiftUI 高频无效重绘\n- 新增跨语言向量与 Todo 增量回滚、调度校验单元测试",
+  "version": "0.4.1",
+  "tag": "pocket-v0.4.1",
+  "published_at": "2026-12-17T02:02:18+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.4.1",
+  "changelog": "## Codecho Pocket v0.4.1 (Build 7)\n\n### 主要更新与修复\n\n- **会话列表与置顶体系优化**：重构会话列表界面，普通会话与讨论组按最新消息时间混排，并共享统一的置顶顺序与交互逻辑。\n- **项目详情重构与 Shift 卡片统一**：统一 Shift 列表行样式与项目详情标签页结构，新增单条目详情卡片弹层（规则、决策、流水线、技能、待办均支持逐项浏览与上下文切换）。\n- **未配对工作站展示与配对体验完善**：工作站列表展示同账号下尚未在本机配对的工作站卡片并支持针对性发起配对；右键/操作菜单区分「解除本机配对（保留卡片以便重配）」与「从账号移除工作站」。\n- **Shift 协议模型增强**：在 `PocketCore` 中补全仓库当前分支摘要（`ShiftRepoSummary`）与分页 Git 提交历史（`repo_commits`）模型和状态隔离。\n- **稳定性修复**：修正身份作用域切换与工作站刷新周期之间的竞态，避免刚拉取的工作站列表被清空。\n\n### 产物说明\n\n- `Codecho-Pocket-v0.4.1-iOS-unsigned.ipa`：iOS `arm64` 未签名安装包（需配合 Sideloadly、AltStore、TrollStore 等重签/侧载工具安装）。",
   "notes": [
-    "新增跨机器 Shift 同步 UI 与协议支持：集成 `cps1-p2p` 密钥派生、对端背书签名触发、7a 合并确认弹窗与条目 `machine_scope` 切换",
-    "升级项目 Todo 同步与调度校验：支持增量 delta 同步、乐观更新回滚快照、`projectTodosV1` 能力门控与历史时间校验（`ShiftTodoScheduleHelper`）",
-    "性能优化：加密与磁盘 IO 异步化、持久化防抖并消除 SwiftUI 高频无效重绘",
-    "新增跨语言向量与 Todo 增量回滚、调度校验单元测试"
+    "## Codecho Pocket v0.4.1 (Build 7)",
+    "### 主要更新与修复",
+    "**会话列表与置顶体系优化**：重构会话列表界面，普通会话与讨论组按最新消息时间混排，并共享统一的置顶顺序与交互逻辑。",
+    "**项目详情重构与 Shift 卡片统一**：统一 Shift 列表行样式与项目详情标签页结构，新增单条目详情卡片弹层（规则、决策、流水线、技能、待办均支持逐项浏览与上下文切换）。",
+    "**未配对工作站展示与配对体验完善**：工作站列表展示同账号下尚未在本机配对的工作站卡片并支持针对性发起配对；右键/操作菜单区分「解除本机配对（保留卡片以便重配）」与「从账号移除工作站」。",
+    "**Shift 协议模型增强**：在 `PocketCore` 中补全仓库当前分支摘要（`ShiftRepoSummary`）与分页 Git 提交历史（`repo_commits`）模型和状态隔离。",
+    "**稳定性修复**：修正身份作用域切换与工作站刷新周期之间的竞态，避免刚拉取的工作站列表被清空。",
+    "### 产物说明",
+    "`Codecho-Pocket-v0.4.1-iOS-unsigned.ipa`：iOS `arm64` 未签名安装包（需配合 Sideloadly、AltStore、TrollStore 等重签/侧载工具安装）。"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.0/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.1/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Pocket-v0.4.0-iOS-unsigned.ipa",
+      "name": "Codecho-Pocket-v0.4.1-iOS-unsigned.ipa",
       "platform": "ios",
       "os": "ios",
       "arch": "arm64",
       "kind": "ipa",
-      "size": 10955466,
-      "sha256": "723ac100c3f587b9280460d723955cc083b8d78642bfb5bc4bf191cc60b8c161",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.0/Codecho-Pocket-v0.4.0-iOS-unsigned.ipa"
+      "size": 11423620,
+      "sha256": "7c7e4c284e164a53405a467e1d0d7fa535eb8e2b63555a3f3aafdb7c1c53f658",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.1/Codecho-Pocket-v0.4.1-iOS-unsigned.ipa"
     }
   ],
-  "build": "6",
-  "source_commit": "39e192d"
+  "build": "7",
+  "source_commit": "fc0f197"
 }
