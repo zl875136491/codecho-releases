@@ -31,8 +31,8 @@ codecho-releases/
 | 端 | Tag 格式 | Release 附件 |
 | --- | --- | --- |
 | `pocket` | `pocket-v<version>` | `Codecho-Pocket-v<version>-iOS-unsigned.ipa` + `checksums.txt` |
-| `desktop` | `desktop-v<version>` | `Codecho-Desktop-v<version>-macOS-universal.zip` + `checksums.txt` |
-| `worker` | `worker-v<version>` | `codecho_v<version>_{darwin,linux}_{arm64,amd64}.tar.gz` + `checksums.txt` |
+| `desktop` | `desktop-v<version>` | `Codecho-Desktop-v<version>-macOS-arm64.zip` + `checksums.txt`（仅 Apple Silicon） |
+| `worker` | `worker-v<version>` | `codecho_v<version>_{darwin_arm64,linux_arm64,linux_amd64}.tar.gz` + `checksums.txt` |
 
 ## 3. `latest-<target>.json` 结构
 

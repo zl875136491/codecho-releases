@@ -19,14 +19,20 @@ RELEASE_REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 DEFAULT_WORKSPACE_ROOT="$(cd "$RELEASE_REPO_DIR/../.." && pwd)"
 
 WORKSPACE_ROOT="${CODECHO_WORKSPACE_ROOT:-$DEFAULT_WORKSPACE_ROOT}"
-POCKET_DIR="${CODECHO_POCKET_DIR:-$WORKSPACE_ROOT/source_code/codecho-pocket}"
-DESKTOP_DIR="${CODECHO_DESKTOP_DIR:-$WORKSPACE_ROOT/source_code/codecho-desktop}"
-WORKER_DIR="${CODECHO_WORKER_DIR:-$WORKSPACE_ROOT/source_code/codecho-worker}"
+if [[ -d "$WORKSPACE_ROOT/repos" ]]; then
+  DEFAULT_SOURCE_ROOT="$WORKSPACE_ROOT/repos"
+else
+  DEFAULT_SOURCE_ROOT="$WORKSPACE_ROOT/source_code"
+fi
+POCKET_DIR="${CODECHO_POCKET_DIR:-$DEFAULT_SOURCE_ROOT/codecho-pocket}"
+DESKTOP_DIR="${CODECHO_DESKTOP_DIR:-$DEFAULT_SOURCE_ROOT/codecho-desktop}"
+WORKER_DIR="${CODECHO_WORKER_DIR:-$DEFAULT_SOURCE_ROOT/codecho-worker}"
 ARTIFACTS_DIR="${CODECHO_ARTIFACTS_DIR:-$WORKSPACE_ROOT/artifacts}"
 
 REPO="${CODECHO_RELEASES_REPO:-zl875136491/codecho-releases}"
 MAIN_BRANCH="${CODECHO_RELEASES_BRANCH:-main}"
-WORKER_PLATFORMS="${CODECHO_WORKER_PLATFORMS:-darwin/arm64,darwin/amd64,linux/arm64,linux/amd64}"
+DESKTOP_ARCH="${CODECHO_DESKTOP_ARCH:-arm64}"
+WORKER_PLATFORMS="${CODECHO_WORKER_PLATFORMS:-darwin/arm64,linux/arm64,linux/amd64}"
 
 TARGET=""
 VERSION_ARG=""
@@ -499,6 +505,9 @@ run_xcodebuild_release() {
     CODE_SIGNING_REQUIRED=NO
     CODE_SIGN_IDENTITY=""
   )
+  if [[ "$label" = "codecho-desktop" ]]; then
+    xc_args+=("ARCHS=$DESKTOP_ARCH")
+  fi
   if [[ -n "$VERSION_ARG" ]]; then
     xc_args+=("MARKETING_VERSION=$version")
   fi
@@ -554,7 +563,7 @@ build_pocket_package() {
     cp -f "$generated_ipa" "$out_ipa"
   fi
 
-  if [[ "$SYNC_ARTIFACTS" -eq 1 && -d "$WORKSPACE_ROOT/source_code" ]]; then
+  if [[ "$SYNC_ARTIFACTS" -eq 1 && ( -d "$WORKSPACE_ROOT/repos" || -d "$WORKSPACE_ROOT/source_code" ) ]]; then
     mkdir -p "$ARTIFACTS_DIR"
     cp -f "$out_ipa" "$ARTIFACTS_DIR/Pocket.ipa"
   fi
@@ -569,7 +578,7 @@ build_desktop_package() {
   local version="$1"
   local build_num="$2"
   local stage_dir="$3"
-  local out_zip="$stage_dir/Codecho-Desktop-v${version}-macOS-universal.zip"
+  local out_zip="$stage_dir/Codecho-Desktop-v${version}-macOS-${DESKTOP_ARCH}.zip"
   local src_app=""
 
   if [[ "$SKIP_BUILD" -eq 0 ]]; then
@@ -600,7 +609,7 @@ build_desktop_package() {
   xattr -cr "$staged_app" >/dev/null 2>&1 || true
   codesign --force --deep --sign - "$staged_app" >/dev/null 2>&1 || log_warn "ad-hoc 重签名未成功，保留原签名"
 
-  if [[ "$SYNC_ARTIFACTS" -eq 1 && -d "$WORKSPACE_ROOT/source_code" ]]; then
+  if [[ "$SYNC_ARTIFACTS" -eq 1 && ( -d "$WORKSPACE_ROOT/repos" || -d "$WORKSPACE_ROOT/source_code" ) ]]; then
     mkdir -p "$ARTIFACTS_DIR"
     rm -rf "$ARTIFACTS_DIR/Codecho.app"
     ditto "$staged_app" "$ARTIFACTS_DIR/Codecho.app"
@@ -611,7 +620,7 @@ build_desktop_package() {
   RESOLVED_BUILD="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$staged_app/Contents/Info.plist" 2>/dev/null || printf '%s' "$build_num")"
   rm -rf "$app_stage"
 
-  ASSET_SPECS=("$out_zip|macos/universal|darwin|universal|app.zip")
+  ASSET_SPECS=("$out_zip|macos/${DESKTOP_ARCH}|darwin|${DESKTOP_ARCH}|app.zip")
   ASSET_FILES=("$out_zip")
 }
 
@@ -666,7 +675,7 @@ build_worker_packages() {
         cp -f "$WORKER_DIR/LICENSE" "$pkg_dir/LICENSE"
       fi
 
-      if [[ "$SYNC_ARTIFACTS" -eq 1 && "$goos" = "$host_os" && "$goarch" = "$host_arch" && -d "$WORKSPACE_ROOT/source_code" ]]; then
+      if [[ "$SYNC_ARTIFACTS" -eq 1 && "$goos" = "$host_os" && "$goarch" = "$host_arch" && ( -d "$WORKSPACE_ROOT/repos" || -d "$WORKSPACE_ROOT/source_code" ) ]]; then
         mkdir -p "$ARTIFACTS_DIR"
         cp -f "$pkg_dir/codecho" "$ARTIFACTS_DIR/codecho"
       fi
