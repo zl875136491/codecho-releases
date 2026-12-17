@@ -2,35 +2,27 @@
   "schema_version": 1,
   "target": "pocket",
   "channel": "stable",
-  "version": "0.4.1",
-  "tag": "pocket-v0.4.1",
-  "published_at": "2026-12-17T02:02:18+08:00",
-  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.4.1",
-  "changelog": "## Codecho Pocket v0.4.1 (Build 7)\n\n### 主要更新与修复\n\n- **会话列表与置顶体系优化**：重构会话列表界面，普通会话与讨论组按最新消息时间混排，并共享统一的置顶顺序与交互逻辑。\n- **项目详情重构与 Shift 卡片统一**：统一 Shift 列表行样式与项目详情标签页结构，新增单条目详情卡片弹层（规则、决策、流水线、技能、待办均支持逐项浏览与上下文切换）。\n- **未配对工作站展示与配对体验完善**：工作站列表展示同账号下尚未在本机配对的工作站卡片并支持针对性发起配对；右键/操作菜单区分「解除本机配对（保留卡片以便重配）」与「从账号移除工作站」。\n- **Shift 协议模型增强**：在 `PocketCore` 中补全仓库当前分支摘要（`ShiftRepoSummary`）与分页 Git 提交历史（`repo_commits`）模型和状态隔离。\n- **稳定性修复**：修正身份作用域切换与工作站刷新周期之间的竞态，避免刚拉取的工作站列表被清空。\n\n### 产物说明\n\n- `Codecho-Pocket-v0.4.1-iOS-unsigned.ipa`：iOS `arm64` 未签名安装包（需配合 Sideloadly、AltStore、TrollStore 等重签/侧载工具安装）。",
+  "version": "0.4.2",
+  "tag": "pocket-v0.4.2",
+  "published_at": "2026-12-17T17:37:44+08:00",
+  "release_url": "https://github.com/zl875136491/codecho-releases/releases/tag/pocket-v0.4.2",
+  "changelog": "新增「字体与字号」设置，可分别调整界面、正文和代码的字体、字号及字重，支持调整正文行距并实时预览。会话、终端和项目等页面随设置更新。iOS arm64 安装包为未签名 IPA，可使用侧载工具重签安装。",
   "notes": [
-    "## Codecho Pocket v0.4.1 (Build 7)",
-    "### 主要更新与修复",
-    "**会话列表与置顶体系优化**：重构会话列表界面，普通会话与讨论组按最新消息时间混排，并共享统一的置顶顺序与交互逻辑。",
-    "**项目详情重构与 Shift 卡片统一**：统一 Shift 列表行样式与项目详情标签页结构，新增单条目详情卡片弹层（规则、决策、流水线、技能、待办均支持逐项浏览与上下文切换）。",
-    "**未配对工作站展示与配对体验完善**：工作站列表展示同账号下尚未在本机配对的工作站卡片并支持针对性发起配对；右键/操作菜单区分「解除本机配对（保留卡片以便重配）」与「从账号移除工作站」。",
-    "**Shift 协议模型增强**：在 `PocketCore` 中补全仓库当前分支摘要（`ShiftRepoSummary`）与分页 Git 提交历史（`repo_commits`）模型和状态隔离。",
-    "**稳定性修复**：修正身份作用域切换与工作站刷新周期之间的竞态，避免刚拉取的工作站列表被清空。",
-    "### 产物说明",
-    "`Codecho-Pocket-v0.4.1-iOS-unsigned.ipa`：iOS `arm64` 未签名安装包（需配合 Sideloadly、AltStore、TrollStore 等重签/侧载工具安装）。"
+    "新增「字体与字号」设置，可分别调整界面、正文和代码的字体、字号及字重，支持调整正文行距并实时预览。会话、终端和项目等页面随设置更新。iOS arm64 安装包为未签名 IPA，可使用侧载工具重签安装。"
   ],
-  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.1/checksums.txt",
+  "checksums_url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.2/checksums.txt",
   "assets": [
     {
-      "name": "Codecho-Pocket-v0.4.1-iOS-unsigned.ipa",
+      "name": "Codecho-Pocket-v0.4.2-iOS-unsigned.ipa",
       "platform": "ios",
       "os": "ios",
       "arch": "arm64",
       "kind": "ipa",
-      "size": 11423620,
-      "sha256": "7c7e4c284e164a53405a467e1d0d7fa535eb8e2b63555a3f3aafdb7c1c53f658",
-      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.1/Codecho-Pocket-v0.4.1-iOS-unsigned.ipa"
+      "size": 11728096,
+      "sha256": "df662c08e7535f84429e1745ca777f433fb0e6a9c743afe08078395efb7f1a18",
+      "url": "https://github.com/zl875136491/codecho-releases/releases/download/pocket-v0.4.2/Codecho-Pocket-v0.4.2-iOS-unsigned.ipa"
     }
   ],
-  "build": "7",
-  "source_commit": "fc0f197"
+  "build": "8",
+  "source_commit": "9ddda3f"
 }
